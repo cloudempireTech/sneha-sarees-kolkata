@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Searchable Catalogue | Sneha Sarees — 99A Park Street, Kolkata</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png">
+  <link rel="icon" href="assets/images/favicon.ico">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="brand-link">
+        <div class="brand-logo-wrap"><img src="assets/images/logo.png" alt="Sneha Sarees Logo" class="brand-logo-img"></div>
+        <div class="brand-text"><span class="brand-title">SNEHA SAREES</span><span class="brand-sub">99A Park Street • Kolkata</span></div>
+      </a>
+      <nav><ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="catalogue.html" class="nav-link active">Catalogue</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="about.html" class="nav-link">Showroom</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul></nav>
+      <div class="header-actions">
+        <a href="contact.html" class="btn-cta-pill">BOOK CODE ↗</a>
+        <button class="hamburger-btn" aria-label="Open menu" aria-expanded="false">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <aside class="nav-links-drawer">
+    <a href="index.html" class="drawer-link">Home</a>
+    <a href="catalogue.html" class="drawer-link active">Catalogue</a>
+    <a href="gallery.html" class="drawer-link">Gallery</a>
+    <a href="about.html" class="drawer-link">Showroom</a>
+    <a href="contact.html" class="drawer-link">Contact</a>
+  </aside>
+
+  <section class="subpage-banner">
+    <div class="shell glide-in">
+      <span class="section-badge" style="background:rgba(255,255,255,0.16); color:#FCA5A5;">Code-Indexed Portfolio</span>
+      <h1 class="hero-title" style="font-size:clamp(2rem,4vw,3rem);">Searchable Saree Catalogue</h1>
+      <p style="color:#E2E8F0;">Search by item code or fabric type and send a prefilled WhatsApp enquiry in one tap.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="search-bar-wrap">
+      <input id="sareeSearchInput" type="search" class="form-control" placeholder="Search saree code or fabric (e.g. SS-LZ103, Tussar, Mashru, Matka)..." aria-label="Search saree catalogue">
+    </div>
+
+    <div class="filter-rail-sticky-wrapper">
+      <div class="portfolio-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="linen">Linen Tissue</button>
+        <button class="filter-btn" data-filter="tussar">Tussar Silk</button>
+        <button class="filter-btn" data-filter="silk">Mashru &amp; Matka</button>
+        <button class="filter-btn" data-filter="handloom">Kota &amp; Handwork</button>
+      </div>
+    </div>
+
+    <div class="portfolio-grid">
+      <article class="offering-card glide-in" data-category="linen" data-code="SS-LZ103">
+        <div class="offering-image-wrap"><img src="assets/images/ig_03.jpg" alt="Linen Zariwork SS-LZ103" class="offering-img"><span class="offering-tag">Linen Tissue</span><span class="code-pill">SS-LZ103</span></div>
+        <div class="offering-body"><h3 class="offering-title">Linen Zariwork Edition</h3><p class="offering-desc">Linen tissue saree with handwoven zari border work.</p><div class="offering-action"><a href="https://wa.me/918282977746?text=Namaste%20Sneha%20Sarees!%20Enquiry%20for%20Code%20SS-LZ103%20(Linen%20Zariwork)." class="btn-card-inquire">Enquire Code SS-LZ103</a></div></div>
+      </article>
+      <article class="offering-card glide-in" data-category="handloom" data-code="SS-HW102">
+        <div class="offering-image-wrap"><img src="assets/images/ig_02.jpg" alt="Handwork Tissue SS-HW102" class="offering-img" loading="lazy" decoding="async"><span class="offering-tag">Handwork</span><span class="code-pill">SS-HW102</span></div>
+        <div class="offering-body"><h3 class="offering-title">French Knot Handwork Saree</h3><p class="offering-desc">Artisanal embroidery tissue weave with festive shimmer.</p><div class="offering-action"><a href="https://wa.me/918282977746?text=Namaste%20Sneha%20Sarees!%20Enquiry%20for%20Code%20SS-HW102%20(Handwork%20Tissue)." class="btn-card-inquire">Enquire Code SS-HW102</a></div></div>
+      </article>
+      <article class="offering-card glide-in" data-category="silk" data-code="SS-MS104">
+        <div class="offering-image-wrap"><img src="assets/images/ig_04.jpg" alt="Mashru Silk SS-MS104" class="offering-img" loading="lazy" decoding="async"><span class="offering-tag">Mashru Silk</span><span class="code-pill">SS-MS104</span></div>
+        <div class="offering-body"><h3 class="offering-title">Mashru Silk Collection</h3><p class="offering-desc">Silky satin-weave mashru drape for evening celebrations.</p><div class="offering-action"><a href="https://wa.me/918282977746?text=Namaste%20Sneha%20Sarees!%20Enquiry%20for%20Code%20SS-MS104%20(Mashru%20Silk)." class="btn-card-inquire">Enquire Code SS-MS104</a></div></div>
+      </article>
+      <article class="offering-card glide-in" data-category="tussar" data-code="SS-TH105">
+        <div class="offering-image-wrap"><img src="assets/images/ig_05.jpg" alt="Tussar Handwork SS-TH105" class="offering-img" loading="lazy" decoding="async"><span class="offering-tag">Tussar Silk</span><span class="code-pill">SS-TH105</span></div>
+        <div class="offering-body"><h3 class="offering-title">Tussar Handwork Drape</h3><p class="offering-desc">Rich handloom tussar adorned with artisanal needlework.</p><div class="offering-action"><a href="https://wa.me/918282977746?text=Namaste%20Sneha%20Sarees!%20Enquiry%20for%20Code%20SS-TH105%20(Tussar%20Handwork)." class="btn-card-inquire">Enquire Code SS-TH105</a></div></div>
+      </article>
+      <article class="offering-card glide-in" data-category="silk" data-code="SS-MT106">
+        <div class="offering-image-wrap"><img src="assets/images/ig_06.jpg" alt="Matka Silk SS-MT106" class="offering-img" loading="lazy" decoding="async"><span class="offering-tag">Matka Silk</span><span class="code-pill">SS-MT106</span></div>
+        <div class="offering-body"><h3 class="offering-title">Handspun Matka Silk</h3><p class="offering-desc">Textured Bengal matka weave with classic contrast pallu.</p><div class="offering-action"><a href="https://wa.me/918282977746?text=Namaste%20Sneha%20Sarees!%20Enquiry%20for%20Code%20SS-MT106%20(Matka%20Silk)." class="btn-card-inquire">Enquire Code SS-MT106</a></div></div>
+      </article>
+      <article class="offering-card glide-in" data-category="tussar" data-code="SS-TS107">
+        <div class="offering-image-wrap"><img src="assets/images/bespoke_tussar.jpg" alt="Golden Zari Tussar SS-TS107" class="offering-img" loading="lazy" decoding="async"><span class="offering-tag">Tussar Silk</span><span class="code-pill">SS-TS107</span></div>
+        <div class="offering-body"><h3 class="offering-title">Ivory &amp; Gold Zari Tussar</h3><p class="offering-desc">Curated bridal &amp; gifting tussar weaves at 99A Park Street.</p><div class="offering-action"><a href="https://wa.me/918282977746?text=Namaste%20Sneha%20Sarees!%20Enquiry%20for%20Code%20SS-TS107%20(Zari%20Tussar)." class="btn-card-inquire">Enquire Code SS-TS107</a></div></div>
+      </article>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <span>© 2026 Sneha Sarees. All rights reserved.</span>
+      <span>Designed &amp; Developed by <a href="https://cloudempire.tech/" target="_blank" rel="noopener noreferrer" style="color:#FCA5A5;">Cloudempire</a></span>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
